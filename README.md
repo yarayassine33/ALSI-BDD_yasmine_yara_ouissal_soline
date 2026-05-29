@@ -4,7 +4,7 @@ L'École des Mille et Une Danses
 INGE1-APP-BDML — EFREI Paris 2025/2026
 ============================================================
 
-Groupe : yara — soline — yasmine — soline
+Groupe : yara — ouissal — yasmine — soline
 Enseignante : Lydia Khelifa Chibout
 Date de rendu : 31 mai 2026
 
